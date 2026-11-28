@@ -1,0 +1,10 @@
+,valor
+horas,8420.0
+precio_medio,71.137
+MAE_modelo,14.175
+MAE_sarimax,20.838
+MAE_persist_semanal,27.359
+RMSE_modelo,20.154
+R2,0.884
+MAE_pct_precio_medio,19.926
+MASE_vs_persist,0.518
